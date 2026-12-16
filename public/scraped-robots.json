@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-11T12:37:27.693Z",
+  "scrapedAt": "2026-12-16T10:29:07.388Z",
   "sites": [
     {
       "siteId": "cs.twinnyservice.com",
@@ -110,27 +110,27 @@
           "registeredDate": "1/16/2026, 9:18:38 AM"
         }
       ],
-      "scrapedAt": "2026-12-11T12:37:36.392Z",
+      "scrapedAt": "2026-12-16T10:29:15.038Z",
       "success": true
     },
     {
       "siteId": "twcs.twinnyservice.com",
       "robots": [],
-      "scrapedAt": "2026-12-11T12:38:08.544Z",
+      "scrapedAt": "2026-12-16T10:29:47.198Z",
       "success": false,
       "error": "Navigation timeout of 30000 ms exceeded"
     },
     {
       "siteId": "in4in.twinnyservice.com",
       "robots": [],
-      "scrapedAt": "2026-12-11T12:38:43.025Z",
+      "scrapedAt": "2026-12-16T10:30:21.692Z",
       "success": false,
       "error": "Waiting for selector `input[type='text']` failed"
     },
     {
       "siteId": "twinnyshow.twinnyservice.com",
       "robots": [],
-      "scrapedAt": "2026-12-11T12:39:15.183Z",
+      "scrapedAt": "2026-12-16T10:30:53.841Z",
       "success": false,
       "error": "Navigation timeout of 30000 ms exceeded"
     },
@@ -180,7 +180,7 @@
           "registeredDate": "2026-06-01 02:35:41"
         }
       ],
-      "scrapedAt": "2026-12-11T12:39:25.346Z",
+      "scrapedAt": "2026-12-16T10:31:04.031Z",
       "success": true
     },
     {
@@ -572,7 +572,7 @@
           "registeredDate": "2026-11-24 06:16:00"
         }
       ],
-      "scrapedAt": "2026-12-11T12:39:35.438Z",
+      "scrapedAt": "2026-12-16T10:31:14.109Z",
       "success": true
     },
     {
@@ -586,7 +586,7 @@
           "registeredDate": "2025-07-18 11:29:26"
         }
       ],
-      "scrapedAt": "2026-12-11T12:39:45.596Z",
+      "scrapedAt": "2026-12-16T10:31:24.318Z",
       "success": true
     }
   ],
